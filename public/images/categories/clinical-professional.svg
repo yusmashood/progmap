@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Clinical and professional placement training</title>
+  <desc id="desc">Editorial illustration of learners undertaking supervised clinical and professional practice in a bright modern clinical teaching environment with diagnostic monitors and medical reference display.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5FAFA"/>
+      <stop offset="100%" stop-color="#E3EEED"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7E2E5"/>
+      <stop offset="100%" stop-color="#C0CED3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#wall)"/>
+  <rect x="0" y="556" width="1280" height="244" fill="url(#floor)"/>
+  <!-- Ceiling trim & linear hospital light -->
+  <rect x="0" y="0" width="1280" height="48" fill="#0B1F3A"/>
+  <rect x="260" y="48" width="260" height="10" rx="4" fill="#FFFFFF"/>
+  <rect x="760" y="48" width="260" height="10" rx="4" fill="#FFFFFF"/>
+  <!-- Frosted privacy glass panel left -->
+  <rect x="64" y="114" width="256" height="410" rx="6" fill="#D5EAE8" stroke="#94B5B2" stroke-width="3"/>
+  <line x1="64" y1="250" x2="320" y2="250" stroke="#94B5B2" stroke-width="2"/>
+  <line x1="64" y1="388" x2="320" y2="388" stroke="#94B5B2" stroke-width="2"/>
+  <!-- Horizontal headwall service rail -->
+  <rect x="374" y="294" width="540" height="36" rx="4" fill="#CBD5E1"/>
+  <rect x="410" y="304" width="38" height="16" rx="2" fill="#0F766E"/>
+  <rect x="464" y="304" width="38" height="16" rx="2" fill="#0B1F3A"/>
+  <!-- Vital-signs waveform diagnostic monitor -->
+  <rect x="404" y="138" width="224" height="134" rx="8" fill="#0B1F3A"/>
+  <rect x="418" y="152" width="196" height="106" rx="3" fill="#0F2C4C"/>
+  <polyline points="430,192 462,192 474,168 486,218 498,180 510,192 550,192 562,170 574,216 586,182 602,192" fill="none" stroke="#2DD4BF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="430,234 468,228 504,238 542,226 578,236 602,230" fill="none" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Wall clinical briefing display -->
+  <rect x="678" y="130" width="220" height="146" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="742" cy="202" r="36" fill="#E6F4F1"/>
+  <rect x="734" y="178" width="16" height="48" rx="3" fill="#0F766E"/>
+  <rect x="718" y="194" width="48" height="16" rx="3" fill="#0F766E"/>
+  <rect x="796" y="176" width="76" height="12" rx="2" fill="#0B1F3A"/>
+  <rect x="796" y="200" width="64" height="8" rx="2" fill="#64748B"/>
+  <rect x="796" y="218" width="70" height="8" rx="2" fill="#64748B"/>
+  <!-- Clinical storage cabinet on right -->
+  <rect x="976" y="182" width="240" height="374" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <line x1="1096" y1="182" x2="1096" y2="556" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="998" y="208" width="76" height="126" rx="3" fill="#EBF4F3"/>
+  <rect x="1118" y="208" width="76" height="126" rx="3" fill="#EBF4F3"/>
+  <rect x="1078" y="388" width="8" height="42" rx="3" fill="#64748B"/>
+  <rect x="1106" y="388" width="8" height="42" rx="3" fill="#64748B"/>
+  <!-- Ground shadows -->
+  <ellipse cx="640" cy="696" rx="390" ry="30" fill="#0B1F3A" opacity="0.14"/>
+  <!-- Examination couch / simulation bay -->
+  <rect x="336" y="514" width="320" height="36" rx="10" fill="#0F766E"/>
+  <polygon points="336,514 432,462 456,496 364,536" fill="#0D645D"/>
+  <rect x="372" y="550" width="248" height="18" fill="#94A3B8"/>
+  <rect x="394" y="568" width="16" height="114" fill="#475569"/>
+  <rect x="582" y="568" width="16" height="114" fill="#475569"/>
+  <!-- Supervising senior clinician (white coat + teal scrubs) -->
+  <g>
+    <ellipse cx="688" cy="364" rx="28" ry="31" fill="#3D2417"/>
+    <path d="M642,438 C642,404 734,404 734,438 L742,606 L634,606 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <polygon points="670,414 706,414 698,530 678,530" fill="#0F766E"/>
+    <!-- Stethoscope arc -->
+    <path d="M666,422 C666,464 710,464 710,422" fill="none" stroke="#0B1F3A" stroke-width="5"/>
+    <circle cx="688" cy="462" r="7" fill="#0B1F3A"/>
+    <rect x="654" y="606" width="26" height="84" rx="5" fill="#0B1F3A"/>
+    <rect x="696" y="606" width="26" height="84" rx="5" fill="#0B1F3A"/>
+  </g>
+  <!-- Clinical placement trainee 1 (scrubs + tablet) -->
+  <g>
+    <ellipse cx="842" cy="378" rx="26" ry="29" fill="#523322"/>
+    <path d="M800,450 C800,418 884,418 884,450 L890,592 L794,592 Z" fill="#0F766E"/>
+    <rect x="812" y="592" width="25" height="96" rx="5" fill="#0B5C56"/>
+    <rect x="849" y="592" width="25" height="96" rx="5" fill="#0B5C56"/>
+    <rect x="762" y="486" width="46" height="34" rx="4" fill="#0B1F3A"/>
+    <rect x="767" y="491" width="36" height="24" rx="2" fill="#E6F4F1"/>
+  </g>
+  <!-- Clinical placement trainee 2 (left observing) -->
+  <g>
+    <ellipse cx="520" cy="374" rx="26" ry="29" fill="#462B1D"/>
+    <path d="M478,446 C478,414 562,414 562,446 L568,514 L472,514 Z" fill="#1E3A5F"/>
+  </g>
+  <!-- Mobile clinical workstation cart -->
+  <rect x="920" y="520" width="90" height="16" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="958" y="536" width="14" height="142" fill="#64748B"/>
+  <rect x="926" y="674" width="78" height="10" rx="4" fill="#334155"/>
+</svg>

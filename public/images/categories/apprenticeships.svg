@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Supervised trade apprenticeship workshop</title>
+  <desc id="desc">Editorial illustration of an apprentice developing practical occupational skills under the supervision of an experienced practitioner at an industrial workshop bench with tools and solar panel frame.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF2F5"/>
+      <stop offset="100%" stop-color="#D9E1E8"/>
+    </linearGradient>
+    <linearGradient id="bench" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BE8E5E"/>
+      <stop offset="100%" stop-color="#9A6D42"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#wall)"/>
+  <rect x="0" y="566" width="1280" height="234" fill="#C4CDD6"/>
+  <!-- Overhead workshop beam & clerestory windows -->
+  <rect x="0" y="0" width="1280" height="118" fill="#1E2F45"/>
+  <g fill="#DDECEB">
+    <rect x="70" y="24" width="230" height="68" rx="2"/>
+    <rect x="340" y="24" width="230" height="68" rx="2"/>
+    <rect x="610" y="24" width="230" height="68" rx="2"/>
+    <rect x="880" y="24" width="230" height="68" rx="2"/>
+  </g>
+  <!-- Tool pegboard on left wall -->
+  <rect x="76" y="166" width="380" height="260" rx="6" fill="#0B1F3A"/>
+  <rect x="92" y="182" width="348" height="228" rx="3" fill="#163154"/>
+  <!-- Wrenches, calipers, safety goggles silhouettes -->
+  <g fill="#94A3B8">
+    <rect x="128" y="210" width="12" height="92" rx="4"/>
+    <circle cx="134" cy="212" r="14"/>
+    <rect x="164" y="220" width="10" height="82" rx="4"/>
+    <circle cx="169" cy="222" r="12"/>
+    <rect x="196" y="232" width="10" height="70" rx="4"/>
+    <rect x="244" y="210" width="16" height="92" rx="3" fill="#D99A4E"/>
+    <rect x="276" y="210" width="16" height="92" rx="3" fill="#0F766E"/>
+    <rect x="318" y="218" width="84" height="12" rx="3" fill="#CBD5E1"/>
+    <rect x="354" y="218" width="12" height="86" rx="3" fill="#CBD5E1"/>
+    <rect x="124" y="336" width="280" height="12" rx="2" fill="#475569"/>
+    <rect x="136" y="356" width="60" height="32" rx="4" fill="#0F766E"/>
+    <rect x="216" y="356" width="60" height="32" rx="4" fill="#D99A4E"/>
+    <rect x="296" y="356" width="60" height="32" rx="4" fill="#64748B"/>
+  </g>
+  <!-- Technical blueprint schematic frame (center wall) -->
+  <rect x="514" y="166" width="286" height="202" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3"/>
+  <rect x="530" y="182" width="254" height="170" fill="#0F766E" opacity="0.1"/>
+  <g stroke="#0F766E" stroke-width="2" fill="none">
+    <rect x="556" y="208" width="90" height="60"/>
+    <line x1="646" y1="238" x2="694" y2="238"/>
+    <circle cx="722" cy="238" r="28"/>
+    <polyline points="556,312 612,312 630,290 650,330 670,312 754,312"/>
+  </g>
+  <!-- Angled solar PV / electrical training rig on right -->
+  <g transform="translate(866, 206)">
+    <polygon points="32,20 326,0 296,210 0,230" fill="#0B1F3A" stroke="#CBD5E1" stroke-width="5"/>
+    <g stroke="#2DD4BF" stroke-width="1.5" opacity="0.45">
+      <line x1="90" y1="16" x2="60" y2="226"/>
+      <line x1="150" y1="12" x2="120" y2="222"/>
+      <line x1="210" y1="8" x2="180" y2="218"/>
+      <line x1="270" y1="4" x2="240" y2="214"/>
+      <line x1="21" y1="90" x2="316" y2="70"/>
+      <line x1="10" y1="160" x2="306" y2="140"/>
+    </g>
+    <rect x="64" y="226" width="16" height="134" fill="#475569"/>
+    <rect x="234" y="214" width="16" height="146" fill="#475569"/>
+  </g>
+  <!-- Master practitioner (left) guiding apprentice (right) -->
+  <g>
+    <ellipse cx="472" cy="364" rx="29" ry="32" fill="#3D2417"/>
+    <!-- Hard hat / safety cap -->
+    <path d="M440,352 C442,324 502,324 504,352 Z" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="434" y="350" width="76" height="7" rx="3" fill="#CBD5E1"/>
+    <path d="M422,442 C422,406 522,406 522,442 L530,560 L414,560 Z" fill="#0B1F3A"/>
+    <path d="M512,446 L584,484 L574,500 L504,468 Z" fill="#0B1F3A"/>
+    <circle cx="584" cy="492" r="10" fill="#3D2417"/>
+  </g>
+  <g>
+    <ellipse cx="702" cy="378" rx="27" ry="30" fill="#4E3121"/>
+    <path d="M672,366 C674,340 730,340 732,366 Z" fill="#D99A4E"/>
+    <rect x="666" y="364" width="72" height="7" rx="3" fill="#B67C35"/>
+    <path d="M654,454 C654,420 750,420 750,454 L756,560 L648,560 Z" fill="#0F766E"/>
+    <path d="M662,458 L602,502 L612,516 L672,478 Z" fill="#0F766E"/>
+    <circle cx="604" cy="510" r="9" fill="#4E3121"/>
+  </g>
+  <!-- Heavy workshop workbench -->
+  <ellipse cx="610" cy="708" rx="440" ry="34" fill="#0B1F3A" opacity="0.16"/>
+  <rect x="190" y="544" width="840" height="32" rx="4" fill="url(#bench)"/>
+  <rect x="190" y="576" width="840" height="10" fill="#734E2E"/>
+  <rect x="236" y="586" width="24" height="122" fill="#1E293B"/>
+  <rect x="960" y="586" width="24" height="122" fill="#1E293B"/>
+  <rect x="260" y="654" width="700" height="14" fill="#334155"/>
+  <!-- Equipment on bench: inverter box, multimeter, tool case -->
+  <rect x="526" y="486" width="128" height="58" rx="4" fill="#E2E8F0" stroke="#334155" stroke-width="2.5"/>
+  <rect x="542" y="500" width="44" height="28" rx="2" fill="#0B1F3A"/>
+  <circle cx="614" cy="514" r="10" fill="#0F766E"/>
+  <rect x="356" y="514" width="66" height="30" rx="4" fill="#D99A4E"/>
+  <rect x="752" y="506" width="110" height="38" rx="4" fill="#1E293B"/>
+  <rect x="782" y="496" width="50" height="10" rx="3" fill="#475569"/>
+</svg>

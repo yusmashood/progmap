@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Specialised post-secondary training studio</title>
+  <desc id="desc">Editorial architectural illustration of learners collaborating in a bright specialised digital and creative post-secondary training studio with timber acoustic baffles, skylight windows, and workstations.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F2F1"/>
+      <stop offset="100%" stop-color="#D4E4E9"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F8FA"/>
+      <stop offset="100%" stop-color="#E6EBF1"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE2E8"/>
+      <stop offset="100%" stop-color="#C6CFD8"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C5986B"/>
+      <stop offset="50%" stop-color="#B68759"/>
+      <stop offset="100%" stop-color="#9E7147"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Room shell -->
+  <rect width="1280" height="800" fill="url(#wall)"/>
+  <polygon points="0,565 1280,565 1280,800 0,800" fill="url(#floor)"/>
+  <!-- Tall industrial loft window on left -->
+  <rect x="44" y="54" width="356" height="476" fill="url(#sky)"/>
+  <!-- Tropical foliage outside -->
+  <circle cx="110" cy="430" r="95" fill="#7EA699" opacity="0.55"/>
+  <circle cx="235" cy="455" r="110" fill="#5D8C7D" opacity="0.5"/>
+  <circle cx="345" cy="410" r="85" fill="#719B8E" opacity="0.45"/>
+  <rect x="44" y="478" width="356" height="52" fill="#9CB3B0" opacity="0.5"/>
+  <!-- Window mullions -->
+  <g stroke="#293E57" stroke-width="6" fill="none">
+    <rect x="44" y="54" width="356" height="476"/>
+    <line x1="163" y1="54" x2="163" y2="530"/>
+    <line x1="282" y1="54" x2="282" y2="530"/>
+    <line x1="44" y1="210" x2="400" y2="210"/>
+    <line x1="44" y1="370" x2="400" y2="370"/>
+  </g>
+  <!-- Sunlight cast -->
+  <polygon points="44,54 400,54 780,800 220,800" fill="url(#sunbeam)"/>
+  <!-- Acoustic timber ceiling baffles -->
+  <rect x="0" y="0" width="1280" height="58" fill="#0B1F3A"/>
+  <g fill="#B98A5C">
+    <rect x="430" y="18" width="70" height="28" rx="2"/>
+    <rect x="520" y="18" width="70" height="28" rx="2"/>
+    <rect x="610" y="18" width="70" height="28" rx="2"/>
+    <rect x="700" y="18" width="70" height="28" rx="2"/>
+    <rect x="790" y="18" width="70" height="28" rx="2"/>
+    <rect x="880" y="18" width="70" height="28" rx="2"/>
+    <rect x="970" y="18" width="70" height="28" rx="2"/>
+    <rect x="1060" y="18" width="70" height="28" rx="2"/>
+    <rect x="1150" y="18" width="70" height="28" rx="2"/>
+  </g>
+  <!-- Pinboard / creative storyboard wall -->
+  <rect x="468" y="122" width="430" height="248" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <!-- Storyboard cards -->
+  <rect x="496" y="150" width="110" height="78" rx="4" fill="#E6F2F0" stroke="#0F766E" stroke-width="2"/>
+  <rect x="510" y="164" width="82" height="32" rx="2" fill="#0F766E" opacity="0.28"/>
+  <rect x="510" y="204" width="54" height="8" rx="2" fill="#0B1F3A" opacity="0.5"/>
+  <rect x="626" y="150" width="110" height="78" rx="4" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="662" cy="186" r="18" fill="#D99A4E" opacity="0.75"/>
+  <rect x="690" y="172" width="32" height="8" rx="2" fill="#475569"/>
+  <rect x="690" y="188" width="24" height="8" rx="2" fill="#94A3B8"/>
+  <rect x="756" y="150" width="110" height="78" rx="4" fill="#EEF2F7" stroke="#0B1F3A" stroke-width="2"/>
+  <polyline points="772,208 796,184 818,196 848,166" fill="none" stroke="#0F766E" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Second row wireframe cards -->
+  <rect x="496" y="248" width="175" height="92" rx="4" fill="#0B1F3A"/>
+  <rect x="514" y="266" width="60" height="56" rx="3" fill="#0F766E"/>
+  <rect x="588" y="268" width="64" height="10" rx="2" fill="#E2E8F0"/>
+  <rect x="588" y="288" width="50" height="8" rx="2" fill="#94A3B8"/>
+  <rect x="588" y="306" width="58" height="8" rx="2" fill="#94A3B8"/>
+  <rect x="692" y="248" width="174" height="92" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="710" y="266" width="138" height="14" rx="2" fill="#CBD5E1"/>
+  <rect x="710" y="290" width="40" height="32" rx="2" fill="#0F766E" opacity="0.7"/>
+  <rect x="760" y="290" width="40" height="32" rx="2" fill="#0B1F3A" opacity="0.7"/>
+  <rect x="810" y="290" width="38" height="32" rx="2" fill="#D99A4E" opacity="0.8"/>
+  <!-- Wall media display on right -->
+  <rect x="954" y="138" width="276" height="196" rx="8" fill="#0B1F3A"/>
+  <rect x="968" y="152" width="248" height="168" rx="3" fill="#132E53"/>
+  <rect x="988" y="176" width="124" height="118" rx="4" fill="#1C4672"/>
+  <circle cx="1050" cy="235" r="34" fill="none" stroke="#2DD4BF" stroke-width="10" stroke-dasharray="150 70"/>
+  <rect x="1130" y="180" width="66" height="16" rx="2" fill="#2DD4BF" opacity="0.75"/>
+  <rect x="1130" y="210" width="52" height="10" rx="2" fill="#94A3B8"/>
+  <rect x="1130" y="232" width="62" height="10" rx="2" fill="#94A3B8"/>
+  <rect x="1130" y="254" width="44" height="10" rx="2" fill="#D99A4E"/>
+  <!-- Indoor potted plant -->
+  <rect x="1166" y="476" width="56" height="78" rx="6" fill="#B5BFC9"/>
+  <ellipse cx="1194" cy="436" rx="44" ry="52" fill="#2D6A5B"/>
+  <ellipse cx="1174" cy="450" rx="28" ry="38" fill="#3E8271"/>
+  <ellipse cx="1214" cy="444" rx="26" ry="34" fill="#235448"/>
+  <!-- Soft floor shadow under studio table -->
+  <ellipse cx="695" cy="696" rx="475" ry="38" fill="#0B1F3A" opacity="0.14"/>
+  <!-- Standing facilitator (left-center) -->
+  <g>
+    <ellipse cx="515" cy="390" rx="28" ry="31" fill="#4A2E20"/>
+    <path d="M472,462 C472,430 558,430 558,462 L566,580 L464,580 Z" fill="#0F766E"/>
+    <rect x="490" y="422" width="50" height="22" rx="8" fill="#4A2E20"/>
+    <!-- Pointing arm -->
+    <path d="M552,452 L612,418 L620,432 L556,472 Z" fill="#0F766E"/>
+    <circle cx="619" cy="422" r="9" fill="#4A2E20"/>
+  </g>
+  <!-- Seated learner 1 (left) -->
+  <g>
+    <ellipse cx="356" cy="428" rx="26" ry="29" fill="#3B2317"/>
+    <path d="M312,502 C312,468 402,468 402,502 L408,582 L306,582 Z" fill="#1E3A5F"/>
+    <path d="M300,520 L306,660" stroke="#0B1F3A" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- Seated learner 2 (center) -->
+  <g>
+    <ellipse cx="748" cy="422" rx="26" ry="29" fill="#543524"/>
+    <path d="M702,494 C702,462 794,462 794,494 L800,582 L696,582 Z" fill="#D99A4E"/>
+  </g>
+  <!-- Seated learner 3 (right) -->
+  <g>
+    <ellipse cx="980" cy="416" rx="27" ry="30" fill="#3E2518"/>
+    <path d="M934,490 C934,458 1026,458 1026,490 L1034,582 L926,582 Z" fill="#0B1F3A"/>
+  </g>
+  <!-- Main studio collaboration table -->
+  <rect x="218" y="544" width="914" height="30" rx="5" fill="url(#wood)"/>
+  <rect x="218" y="572" width="914" height="8" fill="#7D5634"/>
+  <!-- Steel table legs -->
+  <rect x="268" y="580" width="18" height="118" fill="#1E293B"/>
+  <rect x="1064" y="580" width="18" height="118" fill="#1E293B"/>
+  <rect x="666" y="580" width="16" height="106" fill="#334155"/>
+  <!-- Studio monitors & laptops on table -->
+  <!-- Left laptop -->
+  <polygon points="364,544 452,544 438,492 350,492" fill="#334155"/>
+  <rect x="358" y="540" width="110" height="6" rx="2" fill="#1E293B"/>
+  <!-- Center dual-display editing screen -->
+  <rect x="572" y="446" width="136" height="80" rx="4" fill="#0B1F3A"/>
+  <rect x="580" y="454" width="120" height="64" rx="2" fill="#1F4E5F"/>
+  <rect x="592" y="466" width="54" height="36" rx="2" fill="#5EEAD4" opacity="0.65"/>
+  <rect x="654" y="466" width="34" height="10" rx="2" fill="#E2E8F0"/>
+  <rect x="654" y="482" width="28" height="8" rx="2" fill="#94A3B8"/>
+  <rect x="632" y="526" width="16" height="18" fill="#475569"/>
+  <rect x="614" y="540" width="52" height="5" rx="2" fill="#334155"/>
+  <!-- Sketch tablet & stylus -->
+  <rect x="752" y="534" width="88" height="10" rx="2" fill="#1E293B"/>
+  <!-- Right workstation laptop -->
+  <polygon points="888,544 976,544 990,494 902,494" fill="#475569"/>
+  <rect x="866" y="540" width="114" height="6" rx="2" fill="#1E293B"/>
+  <!-- Notebooks & audio headphones accent -->
+  <rect x="498" y="535" width="54" height="9" rx="1" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1"/>
+  <rect x="1028" y="534" width="46" height="10" rx="1" fill="#0F766E"/>
+  <!-- Pendant lights -->
+  <g stroke="#1E293B" stroke-width="2">
+    <line x1="560" y1="58" x2="560" y2="112"/>
+    <line x1="810" y1="58" x2="810" y2="112"/>
+    <line x1="1060" y1="58" x2="1060" y2="112"/>
+  </g>
+  <rect x="506" y="108" width="108" height="10" rx="5" fill="#0B1F3A"/>
+  <rect x="756" y="108" width="108" height="10" rx="5" fill="#0B1F3A"/>
+  <rect x="1006" y="108" width="108" height="10" rx="5" fill="#0B1F3A"/>
+</svg>

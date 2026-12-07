@@ -1,0 +1,8 @@
+{
+  "name": "ProgMap — Connected Education and Learning Opportunities",
+  "description": "ProgMap is connected information infrastructure for post-secondary education and training. It connects educational programmes, institutions, qualifications, skills, occupations, credentials and experiential learning opportunities to support programme discovery, comparison and evidence-based education and career decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

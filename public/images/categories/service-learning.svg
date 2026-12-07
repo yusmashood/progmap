@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Paid service learning community outreach</title>
+  <desc id="desc">Editorial illustration of learners conducting supervised community engagement and public-interest service learning beneath a shaded community pavilion.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9ECEB"/>
+      <stop offset="100%" stop-color="#F2F7F6"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5DDD0"/>
+      <stop offset="100%" stop-color="#CFC4B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#sky)"/>
+  <!-- Soft sun disk -->
+  <circle cx="1070" cy="148" r="76" fill="#FDE6B8" opacity="0.7"/>
+  <!-- Distant community buildings -->
+  <rect x="0" y="340" width="230" height="190" fill="#CFD8E1"/>
+  <polygon points="0,340 115,280 230,340" fill="#8FA3B5"/>
+  <rect x="980" y="355" width="300" height="175" fill="#D5DEE6"/>
+  <polygon points="960,355 1130,295 1280,355" fill="#94A7B8"/>
+  <!-- Shade trees -->
+  <rect x="148" y="370" width="22" height="160" fill="#6E523C"/>
+  <circle cx="160" cy="310" r="92" fill="#3B7A67"/>
+  <circle cx="110" cy="336" r="64" fill="#2E6353"/>
+  <circle cx="212" cy="338" r="58" fill="#4C8C78"/>
+  <rect x="1080" y="360" width="24" height="170" fill="#6E523C"/>
+  <circle cx="1092" cy="300" r="98" fill="#2E6353"/>
+  <circle cx="1040" cy="330" r="66" fill="#3E7F6B"/>
+  <!-- Courtyard ground -->
+  <rect x="0" y="516" width="1280" height="284" fill="url(#ground)"/>
+  <path d="M0,590 Q640,545 1280,600 L1280,800 L0,800 Z" fill="#C7BBA7" opacity="0.45"/>
+  <!-- Open-air community pavilion -->
+  <polygon points="220,210 640,124 1060,210" fill="#0B1F3A"/>
+  <rect x="210" y="206" width="860" height="24" rx="3" fill="#0F766E"/>
+  <rect x="260" y="230" width="22" height="296" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="998" y="230" width="22" height="296" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="282" y="328" width="716" height="192" fill="#F8FAFC"/>
+  <rect x="282" y="468" width="716" height="52" fill="#DCE5EC"/>
+  <!-- Community literacy / health chart easel -->
+  <rect x="520" y="266" width="240" height="156" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <circle cx="585" cy="342" r="36" fill="#E6F4F1"/>
+  <rect x="577" y="318" width="16" height="48" rx="3" fill="#0F766E"/>
+  <rect x="561" y="334" width="48" height="16" rx="3" fill="#0F766E"/>
+  <rect x="642" y="312" width="90" height="12" rx="2" fill="#0B1F3A"/>
+  <rect x="642" y="336" width="76" height="9" rx="2" fill="#64748B"/>
+  <rect x="642" y="356" width="84" height="9" rx="2" fill="#64748B"/>
+  <rect x="642" y="376" width="60" height="9" rx="2" fill="#D99A4E"/>
+  <!-- Ground shadows -->
+  <ellipse cx="640" cy="672" rx="380" ry="34" fill="#0B1F3A" opacity="0.14"/>
+  <!-- Learner facilitating (center-left) -->
+  <g>
+    <ellipse cx="458" cy="404" rx="26" ry="29" fill="#4A2E20"/>
+    <path d="M416,474 C416,442 500,442 500,474 L506,610 L410,610 Z" fill="#0F766E"/>
+    <rect x="434" y="432" width="48" height="20" rx="6" fill="#4A2E20"/>
+    <!-- Clipboard -->
+    <rect x="486" y="486" width="38" height="48" rx="3" fill="#B8875A"/>
+    <rect x="492" y="494" width="26" height="34" fill="#FFFFFF"/>
+  </g>
+  <!-- Supervising coordinator (center-right) -->
+  <g>
+    <ellipse cx="628" cy="396" rx="27" ry="30" fill="#3D2417"/>
+    <path d="M582,468 C582,436 674,436 674,468 L680,582 L576,582 Z" fill="#0B1F3A"/>
+  </g>
+  <!-- Community members / participants (right & foreground) -->
+  <g>
+    <ellipse cx="816" cy="410" rx="26" ry="29" fill="#553624"/>
+    <path d="M772,482 C772,450 860,450 860,482 L866,610 L766,610 Z" fill="#D99A4E"/>
+    <ellipse cx="918" cy="424" rx="24" ry="27" fill="#3E2519"/>
+    <path d="M878,494 C878,464 958,464 958,494 L962,616 L874,616 Z" fill="#1E3A5F"/>
+  </g>
+  <!-- Outreach table -->
+  <rect x="364" y="544" width="552" height="26" rx="4" fill="#B68759"/>
+  <rect x="394" y="570" width="16" height="102" fill="#334155"/>
+  <rect x="870" y="570" width="16" height="102" fill="#334155"/>
+  <!-- Cold-chain carrier box & field kits -->
+  <rect x="524" y="492" width="96" height="52" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <rect x="524" y="492" width="96" height="16" rx="4" fill="#0F766E"/>
+  <rect x="652" y="518" width="66" height="26" rx="3" fill="#0B1F3A"/>
+  <rect x="742" y="528" width="52" height="16" rx="2" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+  <!-- Foreground path stones -->
+  <g fill="#B9AC98" opacity="0.55">
+    <rect x="190" y="704" width="110" height="18" rx="9"/>
+    <rect x="490" y="726" width="160" height="20" rx="10"/>
+    <rect x="850" y="712" width="130" height="18" rx="9"/>
+  </g>
+</svg>
